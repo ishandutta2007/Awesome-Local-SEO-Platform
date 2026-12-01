@@ -54,6 +54,7 @@ The table below outlines top commercial SaaS local SEO suites. *Sorted descendin
 | **[Whitespark](https://whitespark.ca/)** | Specialist local SEO toolkit renowned for deep local citation discovery, review generation, and local search position tracking. | **$16.00/month** (Local Citation Finder, billed annually) | Free Account available (3 citation searches/day, 1 project limit) | **~$10M ARR** (~30 team members) |
 | **[GeoRanker](https://www.georanker.com/)** | Real-time geo-located rank tracker and SERP API supporting local pack monitoring, heatmaps, and competitive intelligence. | **$99.00/month** (Pro plan base) | Free Account available (10 credits/month & 14-day full trial) | **~$3M ARR** |
 | **[Local Falcon](https://www.localfalcon.com/)** | Pioneer in visual geo-grid local rank tracking, providing interactive Map Pack visibility heatmaps across customizable grid radii. | **$24.99/month** (Starter plan with 7,500 credits/month) | Free Account with 100 bonus scan credits upon registration | **~$3M ARR** |
+| **[Fenn.sh](https://fenn.sh/)** | AI-search visibility for local and service businesses: turns services and location into buyer-style prompts, checks ChatGPT, Claude, Gemini, Perplexity and Grok for who gets recommended and which sources are cited, then drafts site fixes and new pages for the gaps. | **$29.00/month** (Starter: 1 website, 10 tracked prompts; Agency $199/month for up to 25 websites) | No free tier; free 30-minute demo, account set up after the demo | **Early stage** (not disclosed) |
 
 ---
 
